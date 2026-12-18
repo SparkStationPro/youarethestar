@@ -150,13 +150,6 @@
     .m-cards{display:none}
   }
 
-  @media (min-width:1000px){
-    .m-bot{position:relative;width:min(100%,1000px);aspect-ratio:840/1400;margin:30px auto 0;padding:120px 110px 190px;display:flex;flex-direction:column;justify-content:space-between;
-      background:url(images/frame.webp) center top/100% 100% no-repeat;-webkit-mask-image:linear-gradient(transparent 0,#000 6%);mask-image:linear-gradient(transparent 0,#000 6%)}
-    .m-bot .m-hl{margin-top:0;white-space:nowrap;font-size:40px}
-    .m-bot .m-txt{max-width:none}
-    .m-bot .m-scene{width:100%}
-  }
 
   body::before{content:"";position:fixed;inset:0;background:url(images/stars3d.webp) center/max(100vw,100vh) no-repeat;pointer-events:none;z-index:0;opacity:.95}
   .m{position:relative;z-index:1}
@@ -176,6 +169,26 @@
     .m-trail .m-what{margin:8px 0 0}
     .m-trail::after{content:"";position:absolute;left:-100vmax;right:-100vmax;bottom:0;height:2px;background:#f2ffff;box-shadow:0 0 3px #9ff,0 0 7px #3ef,0 0 14px rgba(0,190,255,.7)}
     .m-hl{margin-top:28px}
+  }
+
+  @media (min-width:1000px){
+    .m{max-width:none;padding-left:0;padding-right:0}
+    .m-top{max-width:1500px;margin:0 auto;padding:0 24px}
+    .m-neon{margin:6px 0 0}
+    .m-trail{max-width:none;margin:0;padding:40px max(24px,calc((100vw - 1200px)/2)) 44px;background:#000;position:relative;z-index:2}
+    .m-trail::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:#f2ffff;box-shadow:0 0 3px #9ff,0 0 7px #3ef,0 0 14px rgba(0,190,255,.7)}
+    .m-bot{position:relative;width:100%;aspect-ratio:840/1074;margin:0;padding:6vw 13vw 13vw;display:flex;flex-direction:column;justify-content:space-evenly;
+      background:url(images/frame.webp) center/100% 100% no-repeat}
+    .m-bot .m-hl{margin:0;font-size:3.3vw;white-space:nowrap}
+    .m-bot .m-txt{max-width:none;margin:0;font-size:1.75vw;line-height:1.5}
+    .m-bot .m-txt p{margin:0 0 1.4vw}
+    .m-bot .m-scene{width:62vw;margin:0 auto}
+    .m-bot .m-offer{max-width:none;gap:4vw}
+    .m-bot .m-lan{width:17vw}
+    .m-bot .m-39{width:27vw}
+    .m-bot .m-get{font-size:1.75vw;margin-top:1vw}
+    .m-bot .m-get li{margin-bottom:.6vw}
+    footer{margin-top:30px}
   }
 </style>
 </head>
