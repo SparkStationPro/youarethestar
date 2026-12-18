@@ -160,6 +160,15 @@
 
   body::before{content:"";position:fixed;inset:0;background:url(images/stars3d.webp) center/max(100vw,100vh) no-repeat;pointer-events:none;z-index:0;opacity:.95}
   .m{position:relative;z-index:1}
+
+  .m-what{font-weight:600;font-size:19px;line-height:1.4;text-wrap:balance;padding:0 16px;margin:6px 0 26px;text-shadow:0 0 6px #000,0 2px 4px #000}
+  .m-what span{display:block;font-weight:900;font-size:24px;letter-spacing:.04em;line-height:1.2;margin-bottom:6px;color:#ffd36b}
+  @media (min-width:1000px){
+    .m-trail{display:grid;grid-template-columns:1.25fr 1fr;gap:36px;align-items:center;max-width:1200px;margin:28px auto 0}
+    .m-trail .m-stall{width:100%;margin:0}
+    .m-what{text-align:left;font-size:26px;padding:0}
+    .m-what span{font-size:36px;margin-bottom:10px}
+  }
 </style>
 </head>
 <body>
@@ -173,7 +182,10 @@
   <aside class="stack" aria-label="Worlds 5 to 9"><figure class="card" style="--r:4deg"><img src="images/world5.webp" alt="World 5: Super Heros" width="400" height="600" loading="lazy"><b>5</b><figcaption>SUPER HEROS</figcaption></figure><figure class="card" style="--r:-3deg"><img src="images/world6.webp" alt="World 6: Classical Star" width="400" height="600" loading="lazy"><b>6</b><figcaption>CLASSICAL STAR</figcaption></figure><figure class="card" style="--r:3deg"><img src="images/world7.webp" alt="World 7: Time Traveller" width="400" height="600" loading="lazy"><b>7</b><figcaption>TIME TRAVELLER</figcaption></figure><figure class="card" style="--r:-4deg"><img src="images/world8.webp" alt="World 8: Neon Dreams" width="400" height="600" loading="lazy"><b>8</b><figcaption>NEON DREAMS</figcaption></figure><figure class="card" style="--r:3deg"><img src="images/world9.webp" alt="World 9: Magickal Glass" width="400" height="600" loading="lazy"><b>9</b><figcaption>MAGICKAL GLASS</figcaption></figure></aside>
   </div>
   <div class="m-neon" aria-hidden="true"></div>
+  <div class="m-trail">
   <img class="m-stall" src="images/stall.webp" alt="The SparkStation stall: gold You Are the Star banner, red bunting, red carpet and gold rope posts" width="1472" height="1088">
+  <p class="m-what"><span>THE SPARKSTATION</span>A Magic&#8209;Mirror Virtual&#8209;Reality Professional Photography Studio &amp; Multi&#8209;Media Art HUB on wheels.</p>
+  </div>
   <div class="m-bot">
   <h1 class="m-hl">THE HERO INSIDE YOUR CODE</h1>
   <div class="m-txt">
