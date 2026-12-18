@@ -22,7 +22,7 @@
   }
   .wrap{max-width:560px;margin:0 auto;padding:20px 12px 56px;text-align:center}
   .logo{width:calc(100% + 24px);max-width:none;height:auto;display:block;margin:-10px -12px 10px}
-  .logo{-webkit-mask-image:radial-gradient(ellipse 72% 70% at 50% 50%,#000 70%,transparent 100%);mask-image:radial-gradient(ellipse 72% 70% at 50% 50%,#000 70%,transparent 100%)}
+  .logo{-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 72%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 72%,transparent 100%)}
   .trailer{width:100%;height:auto;display:block}
   .numaya{width:calc(100% + 24px);max-width:none;height:auto;display:block;margin:0 -12px 8px}
   .genie-name{font-family:'Cinzel',serif;font-weight:900;font-size:46px;letter-spacing:.1em;line-height:1.1;color:#fff;
@@ -95,9 +95,7 @@
     .genie p{font-size:24px;line-height:1.65;max-width:1050px;margin:0 auto 22px;text-wrap:balance}
   }
 
-  .m{display:none}
   @media (max-width:999px){
-    .page,.wrap.bottom{display:none}
     .m{display:block;max-width:560px;margin:0 auto;padding:0 0 48px;text-align:center;overflow:hidden}
     .m-logo{width:100%;height:auto;display:block;-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}
     .m-numaya{width:88%;height:auto;display:block;margin:-6% auto 0}
@@ -124,14 +122,56 @@
     .mcard b{position:absolute;left:7px;top:7px;width:38px;height:38px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff3c0,#ffd36b 45%,#b8860b);color:#1a1000;font-weight:900;font-size:22px;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 6px #000}
     .mcard figcaption{position:absolute;left:0;right:0;bottom:0;padding:24px 4px 7px;background:linear-gradient(transparent,rgba(0,0,0,.9) 50%);font-weight:800;font-size:13px;line-height:1.15;letter-spacing:.03em}
   }
+
+  @media (min-width:1000px){
+    .m{max-width:1500px;margin:0 auto;padding:0 24px 64px;text-align:center}
+    .m-top{display:grid;grid-template-columns:minmax(150px,200px) minmax(0,1fr) minmax(150px,200px);gap:24px;align-items:stretch}
+    .m-mid{display:flex;flex-direction:column;align-items:center}
+    .m-logo{width:min(100%,760px);height:auto;display:block;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 6%,#000 94%,transparent 100%),linear-gradient(#000 78%,transparent 99%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0,#000 6%,#000 94%,transparent 100%),linear-gradient(#000 78%,transparent 99%);mask-composite:intersect}
+    .m-numaya{width:min(100%,600px);height:auto;display:block;margin-top:-40px}
+    .stack{padding:24px 0 0}
+    .m-neon{height:2px;margin:6px -24px 0;background:#f2ffff;box-shadow:0 0 3px #9ff,0 0 7px #3ef,0 0 14px rgba(0,190,255,.7)}
+    .m-stall{width:min(100%,820px);height:auto;display:block;margin:28px auto 0}
+    .m-hl{font-family:'Cinzel',serif;font-weight:900;font-size:46px;letter-spacing:.02em;margin:34px 0 22px;line-height:1.2;text-shadow:0 0 20px rgba(190,220,255,.7),0 3px 8px #000}
+    .m-txt{max-width:860px;margin:0 auto;font-size:22px;line-height:1.55;text-shadow:0 0 6px #000,0 2px 4px #000}
+    .m-txt p{margin:0 0 22px;text-wrap:balance}
+    .m-txt b{font-weight:800;color:#ffd36b}
+    .m-scene{position:relative;width:min(100%,900px);aspect-ratio:840/330;margin:20px auto 10px}
+    .m-lc{position:absolute;left:3.57%;top:0;width:45.24%;height:auto}
+    .m-mesh{position:absolute;left:66.67%;top:-9.09%;width:32.14%;height:auto;filter:brightness(1.6) drop-shadow(0 0 2px #3ef) drop-shadow(0 0 6px rgba(0,200,255,.6))}
+    .beams{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+    .m-offer{display:flex;align-items:flex-end;justify-content:center;gap:48px;max-width:900px;margin:0 auto}
+    .m-lan{width:230px;height:auto;filter:drop-shadow(0 6px 10px rgba(0,0,0,.8));-webkit-mask-image:linear-gradient(transparent 0,#000 22%);mask-image:linear-gradient(transparent 0,#000 22%)}
+    .m-buy{display:flex;flex-direction:column;align-items:flex-start;padding-bottom:20px}
+    .m-39{width:380px;height:auto;filter:drop-shadow(0 6px 10px rgba(0,0,0,.8))}
+    .m-get{list-style:none;text-align:left;margin-top:16px;font-weight:700;font-size:24px;line-height:1.25;text-shadow:0 0 6px #000,0 2px 3px #000}
+    .m-get li{margin-bottom:10px;white-space:nowrap}
+    .m-get li:before{content:"\2713";color:#9ff;text-shadow:0 0 4px #3ef;font-weight:900;margin-right:10px}
+    .m-cards{display:none}
+  }
+
+  @media (min-width:1000px){
+    .m-bot{position:relative;width:min(100%,1000px);aspect-ratio:840/1400;margin:30px auto 0;padding:120px 110px 190px;display:flex;flex-direction:column;justify-content:space-between;
+      background:url(images/frame.webp) center top/100% 100% no-repeat;-webkit-mask-image:linear-gradient(transparent 0,#000 6%);mask-image:linear-gradient(transparent 0,#000 6%)}
+    .m-bot .m-hl{margin-top:0;white-space:nowrap;font-size:40px}
+    .m-bot .m-txt{max-width:none}
+    .m-bot .m-scene{width:100%}
+  }
 </style>
 </head>
 <body>
 <div class="m">
+  <div class="m-top">
+  <aside class="stack" aria-label="Worlds 0 to 4"><figure class="card" style="--r:-4deg"><img src="images/world0.webp" alt="World 0: Organic" width="400" height="600" loading="lazy"><b>0</b><figcaption>ORGANIC</figcaption></figure><figure class="card" style="--r:3deg"><img src="images/world1.webp" alt="World 1: Space-Opera" width="400" height="600" loading="lazy"><b>1</b><figcaption>SPACE-OPERA</figcaption></figure><figure class="card" style="--r:-3deg"><img src="images/world2.webp" alt="World 2: Super Psystars" width="400" height="600" loading="lazy"><b>2</b><figcaption>SUPER PSYSTARS</figcaption></figure><figure class="card" style="--r:4deg"><img src="images/world3.webp" alt="World 3: Dragon Riders" width="400" height="600" loading="lazy"><b>3</b><figcaption>DRAGON RIDERS</figcaption></figure><figure class="card" style="--r:-3deg"><img src="images/world4.webp" alt="World 4: Mystical Creatures" width="400" height="600" loading="lazy"><b>4</b><figcaption>MYSTICAL CREATURES</figcaption></figure></aside>
+  <div class="m-mid">
   <img class="m-logo" src="images/you-are-the-star.jpg" alt="You Are the Star" width="1500" height="740">
   <img class="m-numaya" src="images/numaya.webp" alt="NUMAYA, the A.I. Genie, holding a crystal ball" width="1000" height="1647">
+  </div>
+  <aside class="stack" aria-label="Worlds 5 to 9"><figure class="card" style="--r:4deg"><img src="images/world5.webp" alt="World 5: Super Heros" width="400" height="600" loading="lazy"><b>5</b><figcaption>SUPER HEROS</figcaption></figure><figure class="card" style="--r:-3deg"><img src="images/world6.webp" alt="World 6: Classical Star" width="400" height="600" loading="lazy"><b>6</b><figcaption>CLASSICAL STAR</figcaption></figure><figure class="card" style="--r:3deg"><img src="images/world7.webp" alt="World 7: Time Traveller" width="400" height="600" loading="lazy"><b>7</b><figcaption>TIME TRAVELLER</figcaption></figure><figure class="card" style="--r:-4deg"><img src="images/world8.webp" alt="World 8: Neon Dreams" width="400" height="600" loading="lazy"><b>8</b><figcaption>NEON DREAMS</figcaption></figure><figure class="card" style="--r:3deg"><img src="images/world9.webp" alt="World 9: Magickal Glass" width="400" height="600" loading="lazy"><b>9</b><figcaption>MAGICKAL GLASS</figcaption></figure></aside>
+  </div>
   <div class="m-neon" aria-hidden="true"></div>
   <img class="m-stall" src="images/stall.webp" alt="The SparkStation stall: gold You Are the Star banner, red bunting, red carpet and gold rope posts" width="1472" height="1088">
+  <div class="m-bot">
   <h1 class="m-hl">THE HERO INSIDE YOUR CODE</h1>
   <div class="m-txt">
     <p>Look closely at anything in nature and you find the same music. The seeds of a sunflower spiral in Fibonacci counts. Shells, storms and galaxies swirl within the same web and scale. This is what is called <b>sacred geometry</b>: the proportions that repeat through all of creation.</p>
@@ -150,44 +190,9 @@
       <ul class="m-get"><li>Pro-Level PhotoShoot</li><li>SMS + eMail Digital Copies</li><li>4x6 Print in an LED Lanyard</li></ul>
     </div>
   </div>
+  </div>
   <div class="m-cards"><figure class="mcard" style="--r:-3deg"><img src="images/world0.webp" alt="World 0: Organic" width="400" height="600" loading="lazy"><b>0</b><figcaption>ORGANIC</figcaption></figure><figure class="mcard" style="--r:3deg"><img src="images/world1.webp" alt="World 1: Space-Opera" width="400" height="600" loading="lazy"><b>1</b><figcaption>SPACE-OPERA</figcaption></figure><figure class="mcard" style="--r:3deg"><img src="images/world2.webp" alt="World 2: Super Psystars" width="400" height="600" loading="lazy"><b>2</b><figcaption>SUPER PSYSTARS</figcaption></figure><figure class="mcard" style="--r:-3deg"><img src="images/world3.webp" alt="World 3: Dragon Riders" width="400" height="600" loading="lazy"><b>3</b><figcaption>DRAGON RIDERS</figcaption></figure><figure class="mcard" style="--r:-3deg"><img src="images/world4.webp" alt="World 4: Mystical Creatures" width="400" height="600" loading="lazy"><b>4</b><figcaption>MYSTICAL CREATURES</figcaption></figure><figure class="mcard" style="--r:3deg"><img src="images/world5.webp" alt="World 5: Super Heros" width="400" height="600" loading="lazy"><b>5</b><figcaption>SUPER HEROS</figcaption></figure><figure class="mcard" style="--r:3deg"><img src="images/world6.webp" alt="World 6: Classical Star" width="400" height="600" loading="lazy"><b>6</b><figcaption>CLASSICAL STAR</figcaption></figure><figure class="mcard" style="--r:-3deg"><img src="images/world7.webp" alt="World 7: Time Traveller" width="400" height="600" loading="lazy"><b>7</b><figcaption>TIME TRAVELLER</figcaption></figure><figure class="mcard" style="--r:-3deg"><img src="images/world8.webp" alt="World 8: Neon Dreams" width="400" height="600" loading="lazy"><b>8</b><figcaption>NEON DREAMS</figcaption></figure><figure class="mcard" style="--r:3deg"><img src="images/world9.webp" alt="World 9: Magickal Glass" width="400" height="600" loading="lazy"><b>9</b><figcaption>MAGICKAL GLASS</figcaption></figure></div>
   <footer>SparkStation</footer>
-</div>
-<div class="page">
-<aside class="stack" aria-label="Worlds 0 to 4"><figure class="card" style="--r:-4deg"><img src="images/world0.webp" alt="World 0: Organic" width="400" height="600" loading="lazy"><b>0</b><figcaption>ORGANIC</figcaption></figure><figure class="card" style="--r:3deg"><img src="images/world1.webp" alt="World 1: Space-Opera" width="400" height="600" loading="lazy"><b>1</b><figcaption>SPACE-OPERA</figcaption></figure><figure class="card" style="--r:-3deg"><img src="images/world2.webp" alt="World 2: Super Psystars" width="400" height="600" loading="lazy"><b>2</b><figcaption>SUPER PSYSTARS</figcaption></figure><figure class="card" style="--r:4deg"><img src="images/world3.webp" alt="World 3: Dragon Riders" width="400" height="600" loading="lazy"><b>3</b><figcaption>DRAGON RIDERS</figcaption></figure><figure class="card" style="--r:-3deg"><img src="images/world4.webp" alt="World 4: Mystical Creatures" width="400" height="600" loading="lazy"><b>4</b><figcaption>MYSTICAL CREATURES</figcaption></figure></aside>
-<main class="wrap">
-
-  <img class="logo" src="images/you-are-the-star.jpg" alt="You Are the Star" width="1500" height="740">
-
-  <div class="row1">
-  <img class="numaya" src="images/numaya.webp" alt="NUMAYA, the A.I. Genie, holding a crystal ball" width="1000" height="1647">
-
-  <div class="side">
-  <img class="trailer" src="images/stall.webp" alt="The SparkStation stall: gold You Are the Star banner, red bunting, red carpet and gold rope posts" width="1472" height="1088">
-
-  <h1 class="what"><span>THE SPARKSTATION</span>A Magic&#8209;Mirror Virtual&#8209;Reality Professional Photography Studio &amp; Multi&#8209;Media Art HUB on wheels.</h1>
-
-  </div>
-  </div>
-
-</main>
-<aside class="stack" aria-label="Worlds 5 to 9"><figure class="card" style="--r:4deg"><img src="images/world5.webp" alt="World 5: Super Heros" width="400" height="600" loading="lazy"><b>5</b><figcaption>SUPER HEROS</figcaption></figure><figure class="card" style="--r:-3deg"><img src="images/world6.webp" alt="World 6: Classical Star" width="400" height="600" loading="lazy"><b>6</b><figcaption>CLASSICAL STAR</figcaption></figure><figure class="card" style="--r:3deg"><img src="images/world7.webp" alt="World 7: Time Traveller" width="400" height="600" loading="lazy"><b>7</b><figcaption>TIME TRAVELLER</figcaption></figure><figure class="card" style="--r:-4deg"><img src="images/world8.webp" alt="World 8: Neon Dreams" width="400" height="600" loading="lazy"><b>8</b><figcaption>NEON DREAMS</figcaption></figure><figure class="card" style="--r:3deg"><img src="images/world9.webp" alt="World 9: Magickal Glass" width="400" height="600" loading="lazy"><b>9</b><figcaption>MAGICKAL GLASS</figcaption></figure></aside>
-</div>
-<div class="wrap bottom">
-  <div class="row2">
-  <section class="part genie">
-    <div class="geo" aria-hidden="true"></div>
-    <h2 class="genie-name">NUMAYA</h2>
-    <div class="line genie-sub">The A.I. Genie</div>
-    <p>Look closely at anything in nature and you find the same music. The seeds of a sunflower spiral in Fibonacci counts. Shells, storms and galaxies swirl within the same web and scale. This is what is called sacred geometry: the proportions that repeat through all of creation.</p>
-    <p>Everything is energy, and your face is the exact shape your energy has taken. Behind every proportion and every angle there is a mystical code that belongs to you alone, written in the language of sacred geometry.</p>
-    <p>The A.I. Genie inside the SparkStation reads this energy print using bio-geometry, extracts from it the DNA of the Hero embedded inside Your Code, and brings that Hero to life as art.</p>
-  </section>
-
-  </div>
-
-  <footer>SparkStation</footer>
-
 </div>
 </body>
 </html>
