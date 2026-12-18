@@ -58,15 +58,9 @@
   @media (min-width:1000px){
     .wrap{max-width:1320px;padding:28px 40px 64px}
     .logo{width:min(100%,900px);margin:0 auto 26px}
-    .row1,.row2{display:grid;grid-template-columns:5fr 7fr;gap:48px;align-items:center}
-    .row2{grid-template-columns:7fr 5fr;align-items:stretch;margin-top:40px}
+    .row1{display:grid;grid-template-columns:6fr 5fr;gap:40px;align-items:center}
     .row1 .numaya{width:100%;margin:0}
     .row1 .side .what{margin-top:30px}
-    .row2 .part{margin:0}
-    .row2 .side{display:flex;flex-direction:column;gap:32px}
-    .row2 .side .part{flex:1;display:flex;flex-direction:column;justify-content:center}
-    .row2>.part{padding:36px 40px;text-align:left}
-    .row2>.part .genie-name,.row2>.part .line{text-align:center}
     .genie-name{font-size:64px}
   }
   .stack{display:none}
@@ -83,6 +77,23 @@
     .card b{position:absolute;left:7px;top:7px;width:40px;height:40px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff3c0,#ffd36b 45%,#b8860b);color:#1a1000;font-weight:900;font-size:24px;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 6px #000}
     .card figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 4px 7px;background:linear-gradient(transparent,rgba(0,0,0,.9) 50%);font-weight:800;font-size:13px;line-height:1.15;letter-spacing:.03em;text-align:center}
   }
+  .what{text-wrap:balance}
+  @media (min-width:1000px){.row1 .what{font-size:25px}.row1 .what span{font-size:34px;white-space:nowrap}.row1 .trailer{width:112%;margin-left:-6%}}
+  .genie{position:relative;overflow:hidden;isolation:isolate;border:1px solid rgba(255,211,107,.45);
+    box-shadow:0 0 0 1px rgba(255,211,107,.15) inset,0 0 60px rgba(120,90,255,.25),0 0 120px rgba(255,190,80,.12);
+    background:radial-gradient(ellipse at 50% 0%,rgba(90,40,160,.55),rgba(8,6,20,.85) 60%)}
+  .genie .geo{opacity:.22;width:min(900px,160%)}
+  .genie .genie-name{background:linear-gradient(180deg,#fff 0%,#fff3c0 40%,#ffd36b 70%,#c8901a 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
+    text-shadow:none;filter:drop-shadow(0 0 18px rgba(255,200,100,.55)) drop-shadow(0 0 40px rgba(160,120,255,.45))}
+  .genie-sub{font-family:'Cinzel',serif;font-weight:900;letter-spacing:.3em;text-transform:uppercase;color:#cfe0ff;text-shadow:0 0 14px rgba(150,190,255,.8)}
+  .genie p{font-size:1.05em}
+  @media (min-width:1000px){
+    .row2{margin-top:56px}
+    .genie{padding:56px 72px 60px}
+    .genie .genie-name{font-size:120px;letter-spacing:.14em}
+    .genie-sub{font-size:28px;margin:6px 0 34px}
+    .genie p{font-size:24px;line-height:1.65;max-width:1050px;margin:0 auto 22px;text-wrap:balance}
+  }
 </style>
 </head>
 <body>
@@ -98,7 +109,7 @@
   <div class="side">
   <img class="trailer" src="images/stall.webp" alt="The SparkStation stall: gold You Are the Star banner, red bunting, red carpet and gold rope posts" width="1472" height="1088">
 
-  <h1 class="what"><span>THE SPARKSTATION</span>A Magic-Mirror Virtual-Reality Professional Photography Studio &amp; A.I. Art HUB on wheels.</h1>
+  <h1 class="what"><span>THE SPARKSTATION</span>A Magic&#8209;Mirror Virtual&#8209;Reality Professional Photography Studio &amp; Multi&#8209;Media Art HUB on wheels.</h1>
 
   </div>
   </div>
@@ -108,28 +119,15 @@
 </div>
 <div class="wrap bottom">
   <div class="row2">
-  <section class="part">
+  <section class="part genie">
+    <div class="geo" aria-hidden="true"></div>
     <h2 class="genie-name">NUMAYA</h2>
-    <div class="line">The A.I. Genie</div>
+    <div class="line genie-sub">The A.I. Genie</div>
     <p>Look closely at anything in nature and you find the same music. The seeds of a sunflower spiral in Fibonacci counts. Shells, storms and galaxies swirl within the same web and scale. This is what is called sacred geometry: the proportions that repeat through all of creation.</p>
     <p>Everything is energy, and your face is the exact shape your energy has taken. Behind every proportion and every angle there is a mystical code that belongs to you alone, written in the language of sacred geometry.</p>
     <p>The A.I. Genie inside the SparkStation reads this energy print using bio-geometry, extracts from it the DNA of the Hero embedded inside Your Code, and brings that Hero to life as art.</p>
   </section>
 
-  <div class="side">
-  <section class="part">
-    <h2 class="tag">ORGANIC</h2>
-    <div class="line">Your Best Moment.</div>
-    <p>Just you and your crew at the very peak of LIFE exactly as you are: taken using Modeling Level Studio, Camera &amp; Lights.</p>
-  </section>
-
-  <section class="part worlds">
-    <div class="geo" aria-hidden="true"></div>
-    <h2 class="tag">SUPER-HEROS<br>of the 9 WORLDS</h2>
-    <div class="line">Your Super-Self, Revealed.</div>
-    <div class="nine">NINE WORLDS. ONE YOU.<br>THE MYSTERY REVEALED.</div>
-  </section>
-  </div>
   </div>
 
   <footer>SparkStation</footer>
