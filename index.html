@@ -169,6 +169,14 @@
     .m-what{text-align:left;font-size:26px;padding:0}
     .m-what span{font-size:36px;margin-bottom:10px}
   }
+
+  @media (max-width:999px){
+    .m-trail{position:relative;z-index:2;background:#000;padding:14px 0 24px;margin-top:0;box-shadow:0 0 0 100vmax #000;clip-path:inset(0 -100vmax)}
+    .m-trail .m-stall{margin:0}
+    .m-trail .m-what{margin:8px 0 0}
+    .m-trail::after{content:"";position:absolute;left:-100vmax;right:-100vmax;bottom:0;height:2px;background:#f2ffff;box-shadow:0 0 3px #9ff,0 0 7px #3ef,0 0 14px rgba(0,190,255,.7)}
+    .m-hl{margin-top:28px}
+  }
 </style>
 </head>
 <body>
