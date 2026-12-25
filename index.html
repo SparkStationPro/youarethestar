@@ -228,6 +228,31 @@
 .soc-i:hover{transform:scale(1.1);box-shadow:0 0 0 2px #ffe08a,0 0 28px rgba(255,210,110,.8),inset 0 0 12px rgba(255,210,120,.35)}
 .soc-h{margin-top:12px;font-weight:700;font-size:15px;letter-spacing:.06em;color:#f1e8ff}
 </style>
+<style id="festcontact">
+.fest{margin:40px auto 0;padding:0 12px;text-align:center}
+.fest-btn{display:inline-block;font-family:'Montserrat',sans-serif;cursor:pointer;color:#fff;background:rgba(8,6,20,.78);border:1.5px solid #ffd36b;border-radius:14px;padding:16px 28px;box-shadow:0 0 18px rgba(255,211,107,.35),inset 0 0 14px rgba(255,211,107,.12);transition:transform .25s,box-shadow .25s}
+.fest-btn:hover{transform:translateY(-3px);box-shadow:0 0 28px rgba(255,211,107,.6),inset 0 0 14px rgba(255,211,107,.2)}
+.fest-btn .q{display:block;font-weight:800;font-size:20px;line-height:1.3}
+.fest-btn .c{display:block;margin-top:6px;font-family:'Cinzel',serif;font-weight:900;font-size:22px;letter-spacing:.08em;color:#ffd36b}
+#fc-modal{display:none;position:fixed;inset:0;z-index:10000;background:rgba(0,0,0,.86);align-items:center;justify-content:center;padding:16px;overflow-y:auto}
+#fc-modal.open{display:flex}
+#fc-box{position:relative;width:100%;max-width:520px;max-height:calc(100vh - 32px);overflow-y:auto;background:#0a0816;border:1px solid rgba(255,211,107,.55);border-radius:18px;padding:30px 26px 26px;text-align:left;box-shadow:0 0 60px rgba(255,211,107,.18),0 30px 80px #000}
+#fc-box h2{font-family:'Cinzel',serif;font-weight:900;font-size:24px;line-height:1.2;color:#ffd36b;margin:0 30px 6px 0}
+#fc-box .sub{font-size:15px;line-height:1.5;margin-bottom:16px}
+#fc-box .sub a{color:#ffd36b}
+.fc-x{position:absolute;top:12px;right:16px;background:none;border:0;color:#fff;font-size:26px;cursor:pointer;line-height:1}
+.fc-f{margin-bottom:12px}
+.fc-f label{display:block;font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:5px}
+.fc-f label i{font-style:normal;font-weight:500;letter-spacing:0;text-transform:none}
+.fc-f input,.fc-f textarea{width:100%;font-family:'Montserrat',sans-serif;font-size:16px;color:#fff;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:11px 14px;outline:none}
+.fc-f input:focus,.fc-f textarea:focus{border-color:#ffd36b}
+.fc-f textarea{resize:vertical}
+.fc-send{width:100%;margin-top:6px;font-family:'Montserrat',sans-serif;font-weight:900;font-size:17px;letter-spacing:.08em;text-transform:uppercase;color:#1a1000;background:linear-gradient(180deg,#fff3c0,#ffd36b 55%,#c8901a);border:0;border-radius:10px;padding:15px;cursor:pointer}
+.fc-send:disabled{opacity:.6}
+#fc-err{display:none;color:#ff8a8a;font-size:14px;margin-top:8px}
+#fc-ok{display:none;text-align:center;padding:30px 0}
+#fc-ok h3{font-family:'Cinzel',serif;font-weight:900;font-size:24px;color:#ffd36b;margin-bottom:8px}
+</style>
 </head>
 <body>
 <div class="m">
@@ -272,7 +297,45 @@
   </div>
   <div class="m-cards"><figure class="mcard" style="--r:-3deg"><img src="images/world0.webp" alt="World 0: Real Organic" width="400" height="600" loading="lazy"><b>0</b><figcaption>REAL ORGANIC</figcaption></figure><figure class="mcard" style="--r:3deg"><img src="images/world1.webp" alt="World 1: Space Jedi" width="400" height="600" loading="lazy"><b>1</b><figcaption>SPACE JEDI</figcaption></figure><figure class="mcard" style="--r:3deg"><img src="images/world2.webp" alt="World 2: Super Psy Stars" width="400" height="600" loading="lazy"><b>2</b><figcaption>SUPER PSY STARS</figcaption></figure><figure class="mcard" style="--r:-3deg"><img src="images/world3.webp" alt="World 3: Dragon Riders" width="400" height="600" loading="lazy"><b>3</b><figcaption>DRAGON RIDERS</figcaption></figure><figure class="mcard" style="--r:-3deg"><img src="images/world4.webp" alt="World 4: Shaman Mystics" width="400" height="600" loading="lazy"><b>4</b><figcaption>SHAMAN MYSTICS</figcaption></figure><figure class="mcard" style="--r:3deg"><img src="images/world5.webp" alt="World 5: Super Heros" width="400" height="600" loading="lazy"><b>5</b><figcaption>SUPER HEROS</figcaption></figure><figure class="mcard" style="--r:3deg"><img src="images/world6.webp" alt="World 6: Classical Star" width="400" height="600" loading="lazy"><b>6</b><figcaption>CLASSICAL STAR</figcaption></figure><figure class="mcard" style="--r:-3deg"><img src="images/world7.webp" alt="World 7: Time Protector" width="400" height="600" loading="lazy"><b>7</b><figcaption>TIME PROTECTOR</figcaption></figure><figure class="mcard" style="--r:-3deg"><img src="images/world8.webp" alt="World 8: Cyberpunk" width="400" height="600" loading="lazy"><b>8</b><figcaption>CYBERPUNK</figcaption></figure><figure class="mcard" style="--r:3deg"><img src="images/world9.webp" alt="World 9: Magickal Being" width="400" height="600" loading="lazy"><b>9</b><figcaption>MAGICKAL BEING</figcaption></figure></div>
   <section class="soc"><div class="soc-t">FOLLOW THE STARS</div><div class="soc-row"><a class="soc-i" href="https://www.instagram.com/youare.thestar/" target="_blank" rel="noopener" aria-label="Instagram @youare.thestar"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></svg></a><a class="soc-i" href="https://www.facebook.com/youarethestar.sparkstation" target="_blank" rel="noopener" aria-label="Facebook You Are The Star"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1z"/></svg></a></div><div class="soc-h">@youare.thestar</div></section>
+  <div class="fest"><button class="fest-btn" id="fc-open" type="button"><span class="q">SparkStation at your festival?</span><span class="c">Contact Us</span></button></div>
   <footer>SparkStation</footer>
 </div>
+<div id="fc-modal" role="dialog" aria-modal="true" aria-labelledby="fc-title">
+ <div id="fc-box">
+  <button class="fc-x" id="fc-close" type="button" aria-label="Close">&#10005;</button>
+  <div id="fc-form">
+   <h2 id="fc-title">SparkStation at your festival</h2>
+   <p class="sub">Tell us about your event and we will get back to you. Or email <a href="mailto:bookings@sparkstationpro.com">bookings@sparkstationpro.com</a></p>
+   <div class="fc-f"><label for="fc-name">Your name</label><input id="fc-name" name="name" type="text" autocomplete="name"></div>
+   <div class="fc-f"><label for="fc-event">Festival / event</label><input id="fc-event" name="event" type="text" placeholder="Name of the festival or event"></div>
+   <div class="fc-f"><label for="fc-dates">Dates <i>(if known)</i></label><input id="fc-dates" name="dates" type="text"></div>
+   <div class="fc-f"><label for="fc-email">Email</label><input id="fc-email" name="email" type="email" autocomplete="email"></div>
+   <div class="fc-f"><label for="fc-phone">Phone <i>(optional)</i></label><input id="fc-phone" name="phone" type="tel" autocomplete="tel"></div>
+   <div class="fc-f"><label for="fc-msg">Message</label><textarea id="fc-msg" name="message" rows="4"></textarea><input type="text" name="_honey" id="fc-honey" style="display:none" tabindex="-1" autocomplete="off"></div>
+   <button class="fc-send" id="fc-send" type="button">Send</button>
+   <p id="fc-err"></p>
+  </div>
+  <div id="fc-ok"><h3>Thank you!</h3><p>We will be in touch very soon.</p></div>
+ </div>
+</div>
+<script id="fcscript">
+(function(){var m=document.getElementById('fc-modal'),err=document.getElementById('fc-err'),btn=document.getElementById('fc-send');
+function op(){m.classList.add('open');document.body.style.overflow='hidden'}
+function cl(){m.classList.remove('open');document.body.style.overflow=''}
+document.getElementById('fc-open').addEventListener('click',op);
+document.getElementById('fc-close').addEventListener('click',cl);
+m.addEventListener('click',function(e){if(e.target===m)cl()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')cl()});
+btn.addEventListener('click',function(){var g=function(i){return document.getElementById(i).value.trim()};
+var d={name:g('fc-name'),event:g('fc-event'),dates:g('fc-dates'),email:g('fc-email'),phone:g('fc-phone'),message:g('fc-msg')};
+err.style.display='none';
+if(g('fc-honey'))return;
+if(!d.name||!d.event||!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(d.email)){err.textContent='Please fill in your name, the festival or event, and a valid email.';err.style.display='block';return}
+d._subject='Festival enquiry (youarethestar.com.au): '+d.event;d._replyto=d.email;d._template='table';
+btn.disabled=true;btn.textContent='Sending...';
+fetch('https://formsubmit.co/ajax/bookings@sparkstationpro.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)})
+.then(function(r){return r.json()}).then(function(j){if(j&&(j.success===true||j.success==='true')){document.getElementById('fc-form').style.display='none';document.getElementById('fc-ok').style.display='block'}else{throw 0}})
+.catch(function(){btn.disabled=false;btn.textContent='Send';err.textContent='Sorry, it did not send. Please email bookings@sparkstationpro.com';err.style.display='block'});});})();
+</script>
 </body>
 </html>
