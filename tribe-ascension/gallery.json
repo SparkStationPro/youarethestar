@@ -1,0 +1,60 @@
+{
+  "event": "Tribe Ascension VI",
+  "sub": [
+    "December 2026",
+    "Hero Reflections"
+  ],
+  "cover": "/images/past/tribe-ascension.jpg",
+  "cover_closed": "",
+  "closed": true,
+  "intro_live": [],
+  "intro_closed": [
+    "Tribe Ascension was the SparkStation's very first test-run, and what a place to start 🌿",
+    "Magical, tribal, down-to-earth and healing. Blue skies, the most loving people, and a first test that went through like a charm 💥",
+    "Here are all the Hero Reflections from that weekend 🔮"
+  ],
+  "empty_note": "",
+  "tags": [
+    "@youare.thestar",
+    "@tribe.ascension"
+  ],
+  "links": {
+    "name": "TRIBE ASCENSION",
+    "rows": [
+      [
+        "",
+        "tribeascension.com.au",
+        "https://tribeascension.com.au"
+      ],
+      [
+        "Instagram",
+        "@tribe.ascension",
+        "https://www.instagram.com/tribe.ascension/"
+      ],
+      [
+        "Facebook",
+        "facebook.com/tribe.ascension",
+        "https://www.facebook.com/tribe.ascension"
+      ]
+    ]
+  },
+  "days": [
+    {
+      "id": "all",
+      "name": "All",
+      "photos": [
+        "photos/011.jpg",
+        "photos/014.jpg",
+        "photos/006.jpg",
+        "photos/009.jpg",
+        "photos/010.jpg",
+        "photos/012.jpg",
+        "photos/013.jpg",
+        "photos/004.jpg",
+        "photos/008.jpg",
+        "photos/005.jpg",
+        "photos/002.jpg"
+      ]
+    }
+  ]
+}
