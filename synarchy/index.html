@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallery · You Are The Star</title>
+<link rel="icon" type="image/png" sizes="48x48" href="/images/favicon-48.png">
+<meta name="theme-color" content="#05040c">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;800;900&family=Cinzel:wght@700;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;color:#fff;font-family:'Montserrat',system-ui,sans-serif;font-weight:500;font-size:17px;line-height:1.55;
+  background:#05040c url(/images/night-sky.jpg) center top/cover fixed;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1200px;margin:0 auto;padding:14px 14px 56px;text-align:center}
+.logo{width:min(70%,360px);height:auto;display:block;margin:0 auto 4px;
+  -webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 70%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 70%,transparent 100%)}
+.cover{display:block;width:min(100%,560px);margin:0 auto;border-radius:14px;overflow:hidden;box-shadow:0 0 0 3px #cdb8f2,0 16px 40px rgba(0,0,0,.9),0 0 50px rgba(255,170,90,.25)}
+.cover img{width:100%;height:auto;display:block}
+.welcome{max-width:760px;margin:26px auto 0;padding:24px 18px;border-radius:18px;background:rgba(8,6,20,.8);border:1px solid rgba(255,211,107,.5);
+  box-shadow:0 0 60px rgba(120,90,255,.22)}
+.welcome h1{font-family:'Cinzel',serif;font-weight:900;font-size:clamp(26px,7vw,46px);letter-spacing:.06em;line-height:1.1;
+  background:linear-gradient(180deg,#fff 0%,#fff3c0 45%,#ffd36b 75%,#c8901a 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.welcome .sub{font-weight:800;letter-spacing:.22em;text-transform:uppercase;font-size:clamp(11px,3.2vw,14px);color:#cfe0ff;margin:8px 0 16px}
+.welcome p{font-size:clamp(16px,4.2vw,19px);margin:0 auto 12px;max-width:640px;text-wrap:pretty}
+.tagnote{font-weight:600;font-size:clamp(15px,3.8vw,18px);color:#f1e8ff;margin:4px auto 6px;line-height:1.45;max-width:620px;text-wrap:balance}
+.share{font-weight:900;font-size:clamp(18px,5vw,26px);color:#ffd36b;margin:18px 0 6px;line-height:1.25;text-wrap:balance}
+.tags{font-weight:800;font-size:clamp(14px,4vw,19px)}.tags span{white-space:nowrap}
+.grid{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:30px}
+.grid .hero{width:calc(50% - 8px)}
+@media (min-width:700px){.grid{gap:20px}.grid .hero{width:calc(33.333% - 14px)}}
+@media (min-width:1000px){.grid{gap:24px}.grid .hero{width:calc(25% - 18px)}}
+.hero{position:relative;aspect-ratio:2/3;border-radius:10px;overflow:hidden;cursor:pointer;transform:rotate(var(--r,0deg));transition:transform .25s;
+  box-shadow:0 0 0 3px #cdb8f2,0 12px 28px rgba(0,0,0,.9),0 0 26px rgba(120,170,255,.25)}
+.hero:hover{transform:rotate(0) scale(1.03)}
+.hero img{width:100%;height:100%;object-fit:cover;display:block}
+.box{position:fixed;inset:0;background:rgba(3,2,8,.95);display:none;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:16px;z-index:9}
+.box.on{display:flex}.box img{max-width:100%;max-height:80vh;border-radius:8px;box-shadow:0 0 40px rgba(120,170,255,.35)}
+.btns{display:flex;gap:12px}
+.btns a,.btns button{font:900 16px 'Montserrat',sans-serif;letter-spacing:.06em;padding:12px 22px;border-radius:30px;border:0;cursor:pointer;text-decoration:none}
+.dl{background:linear-gradient(180deg,#fff3c0,#ffd36b 50%,#c8901a);color:#1a1000}.x{background:rgba(255,255,255,.14);color:#fff}
+.event{max-width:760px;margin:40px auto 0;font-size:15px;line-height:1.9}
+.event b{display:block;font-family:'Cinzel',serif;font-weight:900;letter-spacing:.12em;color:#ffd36b;font-size:17px;margin-bottom:4px}
+.event a{color:#cfe0ff;text-decoration:none;border-bottom:1px solid rgba(207,224,255,.4)}
+footer{margin-top:36px;font-size:14px;letter-spacing:.06em}footer a{color:rgba(255,255,255,.55)}
+
+.days{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:22px auto 0}
+.days a{font:800 14px 'Montserrat',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#1a1000;text-decoration:none;padding:10px 18px;border-radius:30px;background:linear-gradient(180deg,#fff3c0,#ffd36b 50%,#c8901a);box-shadow:0 0 16px rgba(255,211,107,.4)}
+.day{margin-top:40px;scroll-margin-top:14px}
+.day h2{font-family:'Cinzel',serif;font-weight:900;font-size:clamp(26px,7vw,40px);letter-spacing:.1em;line-height:1.1;
+  background:linear-gradient(180deg,#fff 0%,#fff3c0 45%,#ffd36b 75%,#c8901a 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.day .grid{margin-top:18px}
+.soon{margin-top:34px;font-weight:700;color:#cfe0ff}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a href="/"><img class="logo" src="/images/you-are-the-star.jpg" alt="You Are The Star"></a>
+  <div class="cover"><img id="cover" alt=""></div>
+  <section class="welcome">
+    <h1 id="h1"></h1>
+    <div class="sub" id="sub"></div>
+    <div id="intro"></div>
+    <div class="share">'SHARE' the LOVE ❤️‍🔥</div>
+    <div class="tagnote">Please tag yourselves too, Insta handles typed at 2am on a dancefloor don't always come out right 😂</div>
+    <div class="tagnote">Or DM us your phone number or email for the high-res version if for any reason you haven't received it 💚</div>
+    <div class="tags" id="tags"></div>
+  </section>
+  <nav class="days" id="days"></nav>
+  <div id="gal"></div>
+  <div class="event" id="event"></div>
+  <footer><a href="/">YouAreTheStar.com.au</a></footer>
+</div>
+<div class="box" id="box"><img id="big" alt=""><div class="btns"><a class="dl" id="dl" download>DOWNLOAD</a><button class="x" id="x">CLOSE</button></div></div>
+<script>
+// Everything on this page comes from gallery.json in the same folder.
+// While the event runs ("closed": false) each day gets its own section, newest day on top.
+// When the event closes ("closed": true) all days melt into one gallery with no day labels.
+const tilt=[-2,1.5,-1,2,-1.5,1,-2,1.5];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function grid(list,label){const g=document.createElement('div');g.className='grid';
+  list.forEach((src,i)=>{const f=document.createElement('figure');f.className='hero';f.style.setProperty('--r',tilt[i%8]+'deg');
+    f.innerHTML='<img loading="lazy" src="'+esc(src)+'" alt="'+esc(label)+' Hero Reflection '+(i+1)+'">';
+    f.onclick=()=>{$('big').src=src;$('dl').href=src;$('box').classList.add('on')};g.appendChild(f)});return g}
+fetch('gallery.json?'+Date.now()).then(r=>r.json()).then(d=>{
+  document.title=d.event+' · You Are The Star';
+  $('cover').src=d.closed&&d.cover_closed?d.cover_closed:d.cover; $('cover').alt=d.event;
+  $('h1').textContent='Welcome to the '+d.event+' gallery';
+  $('sub').innerHTML=d.sub.map(s=>'<span style="white-space:nowrap">'+esc(s)+'</span>').join(' · ');
+  $('intro').innerHTML=(d.closed?d.intro_closed:d.intro_live).map(p=>'<p>'+esc(p)+'</p>').join('');
+  $('tags').innerHTML=d.tags.map((t,i)=>'<span>'+(i?'+ ':'')+esc(t)+'</span>').join(' ');
+  $('event').innerHTML='<b>'+esc(d.links.name)+'</b>'+d.links.rows.map(r=>(r[0]?esc(r[0])+' ':'')+'<a href="'+esc(r[2])+'">'+esc(r[1])+'</a>').join('<br>');
+  const gal=$('gal'),days=d.days.filter(x=>x.photos.length);
+  if(!days.length){gal.innerHTML='<p class="soon">'+esc(d.empty_note)+'</p>';return}
+  if(d.closed){gal.appendChild(grid(days.flatMap(x=>x.photos),d.event));return}
+  if(days.length>1)$('days').innerHTML=days.map(x=>'<a href="#'+x.id+'">'+esc(x.name)+'</a>').join('');
+  days.slice().reverse().forEach(x=>{const s=document.createElement('section');s.className='day';s.id=x.id;
+    s.innerHTML='<h2>'+esc(x.name)+'</h2>';s.appendChild(grid(x.photos,d.event+' '+x.name));gal.appendChild(s)});
+  if(location.hash){const t=document.querySelector(location.hash);if(t)t.scrollIntoView()}
+});
+$('x').onclick=()=>$('box').classList.remove('on');
+$('box').onclick=e=>{if(e.target===$('box'))$('box').classList.remove('on')};
+</script>
+</body>
+</html>

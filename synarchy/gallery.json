@@ -1,0 +1,39 @@
+{
+  "event": "Synarchy",
+  "sub": [
+    "30 Dec 2026 – 1 Jan 2027",
+    "Hero Reflections"
+  ],
+  "cover": "/synarchy/welcome.jpg",
+  "cover_closed": "",
+  "closed": false,
+  "intro_live": [
+    "Three days, three stages and a brand‑new year 💥",
+    "Every Hero Reflection of each day lands here every evening during the festival 🌙"
+  ],
+  "intro_closed": [
+    "Three days, three stages and a brand‑new year together 💥",
+    "Here are all the Hero Reflections from the whole festival 🔮"
+  ],
+  "empty_note": "The first Hero Reflections land here on the first evening of the festival 🌙",
+  "tags": [
+    "@youare.thestar",
+    "@austraaliens"
+  ],
+  "links": {
+    "name": "SYNARCHY · AUSTRALIENS COLLECTIVE",
+    "rows": [
+      [
+        "",
+        "alienscollective.com",
+        "https://alienscollective.com/gatherings/synarchy-NYE"
+      ],
+      [
+        "Instagram",
+        "@austraaliens",
+        "https://www.instagram.com/austraaliens/"
+      ]
+    ]
+  },
+  "days": []
+}
