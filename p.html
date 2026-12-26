@@ -55,7 +55,8 @@
     return;
   }
   var base = 'https://res.cloudinary.com/' + CLOUD + '/image/upload/';
-  var url = base + 'booth/' + id + '.jpg';                                  // 4:5 photo for Instagram
+  var url = base + 'booth/' + id + '.jpg';                                  // square photo for Instagram
+  var printUrl = base + 'booth/' + id + '_print.jpg';                       // untouched print for Facebook (owner 26/12/2026: no black strips on FB)
   var dl = base + 'fl_attachment:SparkStation/booth/' + id + '_print.jpg';  // untouched print
   var ua = navigator.userAgent;
   var phone = /Android|iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
@@ -64,7 +65,7 @@
   document.getElementById('save').href = dl;
 
   // load the photo first, so the share opens straight away when tapped
-  var file = null;
+  var file = null, printFile = null;
   if (phone && navigator.canShare) {
     fetch(url).then(function (r) { return r.blob(); }).then(function (b) {
       var f = new File([b], 'SparkStation.jpg', { type: 'image/jpeg' });
@@ -73,22 +74,26 @@
         document.getElementById('shares').classList.remove('hidden');
       }
     }).catch(function () {});
+    fetch(printUrl).then(function (r) { return r.blob(); }).then(function (b) {
+      printFile = new File([b], 'SparkStation.jpg', { type: 'image/jpeg' });
+    }).catch(function () {});
   }
   function copy(text) {
     try { if (navigator.clipboard) return navigator.clipboard.writeText(text); } catch (e) {}
     return Promise.reject();
   }
-  function share(tags, app) {
+  function share(tags, app, f) {
     var m = document.getElementById('msg');
     copy(tags).then(function () {
       m.innerHTML = 'Choose <b>' + app + '</b>, then press <b>Paste</b> inside your caption before posting.';
     }, function () {
       m.textContent = 'Choose ' + app + ', then tag ' + (app === 'Instagram' ? '@synarchygathering' : 'AustrAliens Collective') + ' in your caption.';
     });
-    if (file) navigator.share({ files: [file] }).catch(function () {});
+    f = f || file;
+    if (f) navigator.share({ files: [f] }).catch(function () {});
   }
   document.getElementById('ig').addEventListener('click', function () { share(TAGS_IG, 'Instagram'); });
-  document.getElementById('fb').addEventListener('click', function () { share(TAGS_FB, 'Facebook'); });
+  document.getElementById('fb').addEventListener('click', function () { share(TAGS_FB, 'Facebook', printFile); });
 })();
 </script>
 </body>
