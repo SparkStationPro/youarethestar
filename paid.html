@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>SparkStation</title>
+<style>body{margin:0;background:#07071a;color:#fff;font:24px Segoe UI,Helvetica,Arial,sans-serif;text-align:center;padding:80px 20px}</style></head>
+<body><p id="m">Back to SparkStation...</p>
+<script>
+// Square Point of Sale returns here after a card payment (Square needs an https address).
+// state = "<booth laptop address>|<session id>"; the guest is sent straight back to the booth laptop.
+(function(){
+ var raw=new URLSearchParams(location.search).get('data')||'';
+ var host='';
+ try{var d=JSON.parse(raw);host=String(d.state||'').split('|')[0];}catch(e){}
+ // Only addresses on the booth's own Wi-Fi are allowed.
+ if(/^(10\.\d{1,3}|192\.168|172\.(1[6-9]|2\d|3[01]))\.\d{1,3}\.\d{1,3}(:\d{1,5})?$/.test(host)){
+  location.replace('http://'+host+'/paid?data='+encodeURIComponent(raw));
+ }else{
+  document.getElementById('m').textContent='Payment screen finished. Please go back to the SparkStation screen.';
+ }
+})();
+</script></body></html>
