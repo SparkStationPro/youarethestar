@@ -35,5 +35,13 @@
       ]
     ]
   },
-  "days": []
+  "days": [
+    {
+      "id": "day-1",
+      "name": "Day 1",
+      "photos": [
+        "photos/day-1/001.jpg"
+      ]
+    }
+  ]
 }
