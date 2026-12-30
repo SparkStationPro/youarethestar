@@ -40,7 +40,12 @@
       "id": "day-1",
       "name": "Day 1",
       "photos": [
-        "photos/day-1/001.jpg"
+        "photos/day-1/001.jpg",
+        "photos/day-1/002.jpg",
+        "photos/day-1/003.jpg",
+        "photos/day-1/004.jpg",
+        "photos/day-1/005.jpg",
+        "photos/day-1/006.jpg"
       ]
     }
   ]
