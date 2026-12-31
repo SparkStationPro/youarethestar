@@ -44,7 +44,34 @@
         "photos/day-1/003.jpg",
         "photos/day-1/004.jpg",
         "photos/day-1/005.jpg",
-        "photos/day-1/006.jpg"
+        "photos/day-1/006.jpg",
+        "photos/day-1/007.jpg",
+        "photos/day-1/008.jpg",
+        "photos/day-1/009.jpg",
+        "photos/day-1/010.jpg",
+        "photos/day-1/011.jpg"
+      ]
+    },
+    {
+      "id": "day-2",
+      "name": "Day 2",
+      "photos": [
+        "photos/day-2/001.jpg",
+        "photos/day-2/002.jpg",
+        "photos/day-2/003.jpg",
+        "photos/day-2/004.jpg",
+        "photos/day-2/005.jpg",
+        "photos/day-2/006.jpg",
+        "photos/day-2/007.jpg",
+        "photos/day-2/008.jpg",
+        "photos/day-2/009.jpg",
+        "photos/day-2/010.jpg",
+        "photos/day-2/011.jpg",
+        "photos/day-2/012.jpg",
+        "photos/day-2/013.jpg",
+        "photos/day-2/014.jpg",
+        "photos/day-2/015.jpg",
+        "photos/day-2/016.jpg"
       ]
     }
   ]
